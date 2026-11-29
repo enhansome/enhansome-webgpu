@@ -21,7 +21,7 @@
                 "open_issues": 473,
                 "owner": "gpuweb",
                 "repo": "gpuweb",
-                "stars": 5538,
+                "stars": 5540,
                 "topics": [
                   "gpgpu-computing",
                   "gpu",
@@ -59,7 +59,7 @@
             "open_issues": 473,
             "owner": "gpuweb",
             "repo": "gpuweb",
-            "stars": 5538,
+            "stars": 5540,
             "topics": [
               "gpgpu-computing",
               "gpu",
@@ -166,10 +166,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:50:59Z",
-            "open_issues": 1393,
+            "open_issues": 1406,
             "owner": "gfx-rs",
             "repo": "wgpu",
-            "stars": 18658,
+            "stars": 18663,
             "topics": [
               "d3d12",
               "gpu",
@@ -199,7 +199,7 @@
             "open_issues": 127,
             "owner": "floooh",
             "repo": "sokol",
-            "stars": 10468,
+            "stars": 10472,
             "topics": []
           },
           "first_seen": "2026-08-29T00:06:48.152Z"
@@ -220,7 +220,7 @@
             "open_issues": 223,
             "owner": "linebender",
             "repo": "vello",
-            "stars": 4548,
+            "stars": 4551,
             "topics": []
           },
           "first_seen": "2026-09-09T18:50:34.446Z"
@@ -322,7 +322,7 @@
             "id": 700471558,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T08:05:19Z",
+            "last_commit": "2026-11-29T00:59:40Z",
             "open_issues": 13,
             "owner": "google",
             "repo": "dawn",
@@ -393,7 +393,7 @@
             "open_issues": 2,
             "owner": "redcamel",
             "repo": "RedGPU",
-            "stars": 413,
+            "stars": 414,
             "topics": [
               "3d",
               "javascript",
@@ -492,7 +492,7 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A high-performance engine for matrix math, physics simulation, and MCAD and ECAD as code. RunMat checks types, sizes and units before anything runs, executes on CPU and GPU, and runs existing MATLAB-language code as written.",
+            "description": "Design language for geometry, math, physics and circuits. Typed checked MATLAB-syntax math, geometry, FEA physics and circuits as code. Compile to native binaries, STEP AP242, Gerbers and more.",
             "homepage": "https://runmat.com",
             "id": 1027423503,
             "language": "Rust",
@@ -847,7 +847,7 @@
             "open_issues": 2,
             "owner": "greggman",
             "repo": "webgpu-dev-extension",
-            "stars": 51,
+            "stars": 52,
             "topics": []
           },
           "first_seen": "2026-09-09T18:50:34.446Z"
@@ -891,11 +891,11 @@
             "id": 576201,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T20:09:24Z",
-            "open_issues": 401,
+            "last_commit": "2026-11-29T18:50:04Z",
+            "open_issues": 406,
             "owner": "mrdoob",
             "repo": "three.js",
-            "stars": 119650,
+            "stars": 119763,
             "topics": [
               "3d",
               "augmented-reality",
@@ -926,10 +926,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:50:59Z",
-            "open_issues": 1393,
+            "open_issues": 1406,
             "owner": "gfx-rs",
             "repo": "wgpu",
-            "stars": 18658,
+            "stars": 18663,
             "topics": [
               "d3d12",
               "gpu",
@@ -959,7 +959,7 @@
             "open_issues": 37,
             "owner": "mlc-ai",
             "repo": "web-stable-diffusion",
-            "stars": 3724,
+            "stars": 3723,
             "topics": [
               "deep-learning",
               "stable-diffusion",
@@ -1004,8 +1004,8 @@
             "id": 1245252911,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T17:52:20Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-29T03:16:08Z",
+            "open_issues": 10,
             "owner": "darkly-art",
             "repo": "darkly",
             "stars": 423,
@@ -1533,7 +1533,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:14:12.050Z",
+    "last_updated": "2026-11-29T22:16:02.601Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Curated list of awesome things around WebGPU ecosystem. ",
