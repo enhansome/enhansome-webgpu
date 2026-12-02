@@ -18,10 +18,10 @@
                 "language": "Bikeshed",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-28T14:24:06Z",
-                "open_issues": 473,
+                "open_issues": 477,
                 "owner": "gpuweb",
                 "repo": "gpuweb",
-                "stars": 5542,
+                "stars": 5544,
                 "topics": [
                   "gpgpu-computing",
                   "gpu",
@@ -56,10 +56,10 @@
             "language": "Bikeshed",
             "license": "NOASSERTION",
             "last_commit": "2026-11-28T14:24:06Z",
-            "open_issues": 473,
+            "open_issues": 477,
             "owner": "gpuweb",
             "repo": "gpuweb",
-            "stars": 5542,
+            "stars": 5544,
             "topics": [
               "gpgpu-computing",
               "gpu",
@@ -165,11 +165,11 @@
             "id": 148686316,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T01:31:44Z",
-            "open_issues": 1400,
+            "last_commit": "2026-12-02T11:39:20Z",
+            "open_issues": 1404,
             "owner": "gfx-rs",
             "repo": "wgpu",
-            "stars": 18676,
+            "stars": 18693,
             "topics": [
               "d3d12",
               "gpu",
@@ -195,11 +195,11 @@
             "id": 97212490,
             "language": "C",
             "license": "Zlib",
-            "last_commit": "2026-11-26T19:00:17Z",
-            "open_issues": 130,
+            "last_commit": "2026-12-02T12:53:58Z",
+            "open_issues": 131,
             "owner": "floooh",
             "repo": "sokol",
-            "stars": 10478,
+            "stars": 10484,
             "topics": []
           },
           "first_seen": "2026-08-29T00:06:48.152Z"
@@ -216,11 +216,11 @@
             "id": 255966443,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T01:08:16Z",
-            "open_issues": 221,
+            "last_commit": "2026-12-01T23:39:58Z",
+            "open_issues": 229,
             "owner": "linebender",
             "repo": "vello",
-            "stars": 4554,
+            "stars": 4556,
             "topics": []
           },
           "first_seen": "2026-09-09T18:50:34.446Z"
@@ -241,7 +241,7 @@
             "open_issues": 11,
             "owner": "ChartGPU",
             "repo": "ChartGPU",
-            "stars": 3279,
+            "stars": 3281,
             "topics": [
               "awesome-list",
               "candlestick-chart",
@@ -297,11 +297,11 @@
             "id": 816390466,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T13:17:16Z",
-            "open_issues": 63,
+            "last_commit": "2026-12-02T10:58:25Z",
+            "open_issues": 59,
             "owner": "wcandillon",
             "repo": "react-native-webgpu",
-            "stars": 1293,
+            "stars": 1295,
             "topics": [
               "dawn",
               "react-native",
@@ -322,11 +322,11 @@
             "id": 700471558,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T04:21:43Z",
+            "last_commit": "2026-12-02T10:24:59Z",
             "open_issues": 13,
             "owner": "google",
             "repo": "dawn",
-            "stars": 1226,
+            "stars": 1229,
             "topics": [
               "dawn",
               "emdawnwebgpu",
@@ -351,7 +351,7 @@
             "open_issues": 50,
             "owner": "webgpu-native",
             "repo": "webgpu-headers",
-            "stars": 596,
+            "stars": 595,
             "topics": []
           },
           "first_seen": "2026-08-29T00:06:48.152Z"
@@ -389,8 +389,8 @@
             "id": 223094122,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T04:39:26Z",
-            "open_issues": 12,
+            "last_commit": "2026-12-02T06:27:27Z",
+            "open_issues": 13,
             "owner": "redcamel",
             "repo": "RedGPU",
             "stars": 414,
@@ -424,10 +424,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-23T14:34:09Z",
-            "open_issues": 114,
+            "open_issues": 115,
             "owner": "webgpu-tools",
             "repo": "wesl-spec",
-            "stars": 351,
+            "stars": 352,
             "topics": [
               "gpu",
               "graphics",
@@ -480,7 +480,7 @@
             "open_issues": 0,
             "owner": "brendan-duncan",
             "repo": "wgsl_reflect",
-            "stars": 300,
+            "stars": 301,
             "topics": [
               "javascript",
               "webgpu",
@@ -501,7 +501,7 @@
             "id": 1027423503,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T02:48:29Z",
+            "last_commit": "2026-12-02T01:08:01Z",
             "open_issues": 6,
             "owner": "runmat-org",
             "repo": "runmat",
@@ -667,6 +667,27 @@
         },
         {
           "node_type": "item",
+          "title": "Thimbleberry",
+          "description": "Reusable WebGPU shaders and support functions.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "WebGPU utilities",
+            "homepage": null,
+            "id": 616252711,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-08-13T04:31:03Z",
+            "open_issues": 0,
+            "owner": "mighdoll",
+            "repo": "thimbleberry",
+            "stars": 23,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:06:48.152Z"
+        },
+        {
+          "node_type": "item",
           "title": "Vienna WebGPU Engine",
           "description": "Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.",
           "children": [],
@@ -685,27 +706,6 @@
             "topics": []
           },
           "first_seen": "2026-09-09T18:50:34.446Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Thimbleberry",
-          "description": "Reusable WebGPU shaders and support functions.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "WebGPU utilities",
-            "homepage": null,
-            "id": 616252711,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-08-13T04:31:03Z",
-            "open_issues": 0,
-            "owner": "mighdoll",
-            "repo": "thimbleberry",
-            "stars": 22,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:06:48.152Z"
         },
         {
           "node_type": "item",
@@ -794,11 +794,11 @@
             "id": 621883685,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T00:48:39Z",
+            "last_commit": "2026-12-02T00:18:13Z",
             "open_issues": 4,
             "owner": "brendan-duncan",
             "repo": "webgpu_inspector",
-            "stars": 381,
+            "stars": 382,
             "topics": [
               "chrome-extensions",
               "developer-tools",
@@ -851,7 +851,7 @@
             "open_issues": 2,
             "owner": "greggman",
             "repo": "webgpu-dev-extension",
-            "stars": 52,
+            "stars": 53,
             "topics": []
           },
           "first_seen": "2026-09-09T18:50:34.446Z"
@@ -895,11 +895,11 @@
             "id": 576201,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:52:42Z",
-            "open_issues": 404,
+            "last_commit": "2026-12-02T10:23:30Z",
+            "open_issues": 409,
             "owner": "mrdoob",
             "repo": "three.js",
-            "stars": 119928,
+            "stars": 120056,
             "topics": [
               "3d",
               "augmented-reality",
@@ -929,11 +929,11 @@
             "id": 148686316,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T01:31:44Z",
-            "open_issues": 1400,
+            "last_commit": "2026-12-02T11:39:20Z",
+            "open_issues": 1404,
             "owner": "gfx-rs",
             "repo": "wgpu",
-            "stars": 18676,
+            "stars": 18693,
             "topics": [
               "d3d12",
               "gpu",
@@ -963,7 +963,7 @@
             "open_issues": 37,
             "owner": "mlc-ai",
             "repo": "web-stable-diffusion",
-            "stars": 3723,
+            "stars": 3725,
             "topics": [
               "deep-learning",
               "stable-diffusion",
@@ -988,10 +988,10 @@
             "language": "TypeScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-10-02T17:33:05Z",
-            "open_issues": 36,
+            "open_issues": 37,
             "owner": "webgpu",
             "repo": "webgpu-samples",
-            "stars": 2200,
+            "stars": 2202,
             "topics": []
           },
           "first_seen": "2026-08-29T00:06:48.152Z"
@@ -1117,7 +1117,7 @@
             "open_issues": 1,
             "owner": "kishimisu",
             "repo": "WebGPU-Fluid-Simulation",
-            "stars": 135,
+            "stars": 136,
             "topics": []
           },
           "first_seen": "2026-08-29T00:06:48.152Z"
@@ -1201,7 +1201,7 @@
             "open_issues": 2,
             "owner": "tsherif",
             "repo": "webgpu-examples",
-            "stars": 81,
+            "stars": 82,
             "topics": [
               "3d-graphics",
               "webgpu"
@@ -1327,7 +1327,7 @@
             "open_issues": 0,
             "owner": "mighdoll",
             "repo": "thimbleberry",
-            "stars": 22,
+            "stars": 23,
             "topics": []
           },
           "first_seen": "2026-08-29T00:06:48.152Z"
@@ -1485,7 +1485,7 @@
             "open_issues": 19,
             "owner": "takahirox",
             "repo": "webgpu-devtools",
-            "stars": 190,
+            "stars": 191,
             "topics": []
           },
           "first_seen": "2026-08-29T00:06:48.152Z"
@@ -1537,7 +1537,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:06:59.201Z",
+    "last_updated": "2026-12-02T13:16:00.010Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Curated list of awesome things around WebGPU ecosystem. ",
@@ -1546,10 +1546,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-09-10T09:00:23Z",
-      "open_issues": 66,
+      "open_issues": 67,
       "owner": "mikbry",
       "repo": "awesome-webgpu",
-      "stars": 2024,
+      "stars": 2025,
       "topics": [
         "3d",
         "awesome",
